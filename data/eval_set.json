@@ -1,0 +1,10 @@
+[
+  {"question": "How long does a standard prior authorization review take?", "source": "prior_authorization.md"},
+  {"question": "Do I need prior authorization for emergency care?", "source": "prior_authorization.md"},
+  {"question": "What tier are specialty drugs and where must they be filled?", "source": "pharmacy_benefits.md"},
+  {"question": "What is step therapy?", "source": "pharmacy_benefits.md"},
+  {"question": "Is there a copay for behavioral health telehealth?", "source": "telehealth.md"},
+  {"question": "Are audio-only visits covered?", "source": "telehealth.md"},
+  {"question": "What is the deadline for providers to submit claims?", "source": "claims_appeals.md"},
+  {"question": "How fast are expedited appeals decided?", "source": "claims_appeals.md"}
+]
