@@ -1,0 +1,8 @@
+numpy>=1.26
+scikit-learn>=1.4
+fastapi>=0.110
+uvicorn>=0.29
+pydantic>=2.6
+openai>=1.30          # optional: only used when OPENAI_API_KEY is set
+pytest>=8.0
+# sentence-transformers>=2.7   # optional: real embeddings instead of TF-IDF
